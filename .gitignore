@@ -1,0 +1,10 @@
+# Personal data and generated files
+profile.json
+jobs.csv
+applications.csv
+application_draft.txt
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
